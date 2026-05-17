@@ -9,7 +9,9 @@ A full-stack real-time polling system built for the Research Grid technical asse
 Frontend: <your vercel url>  
 Backend: <your render url>
 
-GitHub Repository: :contentReference[oaicite:2]{index=2}
+## GitHub Repository
+
+[View Repository](https://github.com/tusharrajput51220/rgrid_assessment)
 
 ---
 
@@ -156,9 +158,9 @@ docker compose down
 
 ```env
 PORT=5000
-MONGO_URI=your_mongodb_uri
+MONGO_URI=mongodb+srv://tusharrajput51220:Esxp2UcwuoGC5fFD@cluster0.cjyuatb.mongodb.net/rgrid?retryWrites=true&w=majority
 CLIENT_URL=http://localhost:3000
-SESSION_SECRET=your_secret
+SESSION_SECRET=mysecret123
 ADMIN_USERNAME=admin
 ADMIN_PASSWORD=admin123
 ```
