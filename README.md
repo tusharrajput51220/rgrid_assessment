@@ -6,12 +6,20 @@ A full-stack real-time polling system built for the Research Grid technical asse
 
 ## Live Demo
 
-Frontend: <your vercel url>  
-Backend: <your render url>
+- **User Voting Portal:** [https://rgrid-assessment.vercel.app/vote](https://rgrid-assessment.vercel.app/vote)
+- **Admin Dashboard:** [https://rgrid-assessment.vercel.app/admin](https://rgrid-assessment.vercel.app/admin)
+- **Backend API:** [https://rgrid-backend-4690.onrender.com/](https://rgrid-backend-4690.onrender.com/)
 
 ## GitHub Repository
 
 [View Repository](https://github.com/tusharrajput51220/rgrid_assessment)
+
+---
+
+## Default Admin Credentials
+
+Username: admin  
+Password: admin123
 
 ---
 
@@ -64,13 +72,6 @@ Backend: <your render url>
 
 - Fully dockerized application
 - One-command startup using docker-compose
-
----
-
-## Default Admin Credentials
-
-Username: admin  
-Password: admin123
 
 ---
 
