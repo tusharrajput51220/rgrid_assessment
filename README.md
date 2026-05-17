@@ -159,8 +159,8 @@ docker compose down
 
 ```env
 PORT=5000
+NODE_ENV=development
 MONGO_URI=mongodb+srv://tusharrajput51220:Esxp2UcwuoGC5fFD@cluster0.cjyuatb.mongodb.net/rgrid?retryWrites=true&w=majority
-CLIENT_URL=http://localhost:3000
 SESSION_SECRET=mysecret123
 ADMIN_USERNAME=admin
 ADMIN_PASSWORD=admin123
