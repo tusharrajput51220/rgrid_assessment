@@ -1,0 +1,29 @@
+Client State vs Server State
+useEffect + fetch
+QueryClient
+useQuery
+queryKey
+Caching
+staleTime
+Refetching
+useMutation
+invalidateQueries
+setQueryData
+Optimistic Updates
+Pagination
+Infinite Queries
+DevTools
+
+
+
+
+Questions
+i am still confued as cache data is stored in ram of laptop or in browser cache.. is both same or different.. please clear
+
+
+
+
+Performance
+1. React.memo
+2. useMemo
+3. useCallback

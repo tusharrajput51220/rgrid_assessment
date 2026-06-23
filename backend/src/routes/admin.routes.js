@@ -1,4 +1,3 @@
-console.log("emitting socket update...");
 import express from "express";
 import {
   login,

@@ -5,6 +5,7 @@ import env from "./config/env.js";
 import connectDB from "./config/db.js";
 import { initSocket } from "./config/socket.js";
 import seedNominees from "./seeders/nomineeSeeder.js";
+import seedEmployees from "./seeders/employee.seeder.js";
 
 const startServer = async () => {
   try {
@@ -17,6 +18,7 @@ const startServer = async () => {
       seed default nominees
     */
     await seedNominees();
+    await seedEmployees();
 
     /*
       create http server
